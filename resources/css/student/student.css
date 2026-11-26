@@ -1,0 +1,45 @@
+.netacad-sidebar {
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+}
+
+.netacad-nav-item {
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    transition: all 0.15s ease;
+    font-size: 0.88rem;
+}
+
+.netacad-nav-item:hover {
+    background-color: #f8f5f1;
+}
+
+.netacad-nav-item.active {
+    background-color: #f3e8dc;
+    border-left-color: #8b4e24;
+    font-weight: 600;
+    color: #6f3e1d;
+}
+
+.student-option-card {
+    border: 2px solid #dee2e6;
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    background-color: #fff;
+    user-select: none;
+}
+
+.student-option-card:hover {
+    border-color: #8b4e24;
+    background-color: #fcf9f6;
+}
+
+.student-option-card.selected {
+    border-color: #6f3e1d;
+    background-color: #f5ebe0;
+    box-shadow: 0 4px 12px rgba(111, 62, 29, 0.14);
+}

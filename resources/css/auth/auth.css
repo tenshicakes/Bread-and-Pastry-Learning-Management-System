@@ -1,0 +1,46 @@
+body.auth-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f3ed 0%, #eadbc8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 12px 32px rgba(74, 44, 24, 0.12);
+    overflow: hidden;
+}
+
+.auth-header {
+    background-color: #6f3e1d;
+    color: #fff;
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+}
+
+.auth-brand-logo {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #fff;
+    padding: 4px;
+}
+
+.btn-bakery {
+    background-color: #8b4e24;
+    border-color: #8b4e24;
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-bakery:hover {
+    background-color: #6f3e1d;
+    border-color: #6f3e1d;
+    color: #fff;
+}

@@ -1,0 +1,96 @@
+:root {
+    --sidebar-width: 260px;
+    --bakery-primary: #6f3e1d;
+    --bakery-secondary: #8b4e24;
+    --bakery-cream: #f8f5f1;
+}
+
+body.portal-body {
+    background-color: var(--bakery-cream);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.portal-sidebar {
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    background-color: #2b1d14;
+    color: #f4ece4;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1030;
+    transition: transform 0.25s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+.portal-sidebar .brand-box {
+    padding: 1.15rem 1.25rem;
+    background-color: #1f140d;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.portal-sidebar .nav-link {
+    color: rgba(244, 236, 228, 0.78);
+    padding: 0.7rem 1.25rem;
+    border-radius: 0.5rem;
+    margin: 0.15rem 0.75rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    transition: all 0.15s ease;
+}
+
+.portal-sidebar .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.portal-sidebar .nav-link.active {
+    color: #fff;
+    background-color: var(--bakery-secondary);
+    font-weight: 600;
+}
+
+.portal-main {
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.25s ease-in-out;
+}
+
+.portal-topbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6ddd3;
+    padding: 0.75rem 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.btn-bakery {
+    background-color: var(--bakery-secondary);
+    border-color: var(--bakery-secondary);
+    color: #fff;
+}
+
+.btn-bakery:hover {
+    background-color: var(--bakery-primary);
+    border-color: var(--bakery-primary);
+    color: #fff;
+}
+
+@media (max-width: 991.98px) {
+    .portal-sidebar {
+        transform: translateX(-100%);
+    }
+    .portal-sidebar.show {
+        transform: translateX(0);
+    }
+    .portal-main {
+        margin-left: 0;
+    }
+}
